@@ -13,7 +13,7 @@ Inégalé en terme de puissance et de technique, le Taekwon-Do est également re
 Bergel Taekwon-Do fait parti de l'association [Association Taekwon-Do ITF Canton de Berne/Verein Taekwon-Do ITF Kanton Bern](https://taekwondoitf-bern.github.io/) et de la [Fédération Suisse de Taekwon-Do ITF](https://www.taekwondo-itf.ch).
 
 
-![Alt Logo Bern](images/SmallLogo_Bergel.png)
+![Alt Logo Bern](images/SmallLogo_Bergel.png){:width="75%"}
 ![Alt Logo Bern](images/Logo_Bern.png){:width="50%"}
 ![Alt Logo Swiss](images/logo_Switzerland.jpg){:width="100%"}
 
