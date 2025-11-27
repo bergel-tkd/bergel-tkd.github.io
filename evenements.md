@@ -3,6 +3,8 @@ layout: page
 title: Évènements
 ---
 2025:
+  - 29 novembre: [Championnat à Castellanza, Milano (IT)](https://www.handlesport.com/event/view?id=57)
+  - 23 novembre: Passage de ceintures
   - 20 septembre: Championnat Suisse, à Rüti (CH)
   - 06 septembre: Séminaire national à Berne
   - 08-09 juin: [Golden Summer Camp Sardenia](https://fariguoriolani.com/golden-summer-camp/)
