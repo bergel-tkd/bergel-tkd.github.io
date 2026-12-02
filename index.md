@@ -1,28 +1,33 @@
 ---
-layout: home 
+layout: home
+lang: de
 ---
 
-Bienvenue sur le site web du club _Bergel Taekwon-Do ITF_. [Flyer](docs/2025-05-11-Flyer.pdf)
+Willkommen auf der Website des Vereins _Bergel Taekwon-Do ITF_. [Flyer](docs/2026-11-27-Flyer.pdf)
 
-![Alt Logo Bern](images/IMG_6461.PNG){:width="40%"}
+![Bergel Taekwon-Do ITF in Landsberg am Lech](images/IMG_6461.PNG){:width="40%"}
 
-Originaire de la Corée, le Taekwon-Do est un art martial fondé en 1955 par le Général Choi Hong Hi.
+Taekwon-Do ist eine koreanische Kampfkunst, die 1955 von General Choi Hong Hi gegründet wurde.
 
-Inégalé en terme de puissance et de technique, le Taekwon-Do est également reconnu comme étant formateur de l’esprit. Ces préceptes favorisent à développer le sens de la justice, une force de caractère, d’humilité et de détermination. C’est pourquoi le Taekwon-Do est qualifié « d’Art d’autodéfense ».
+Taekwon-Do ist für seine Kraft und Technik bekannt und schult auch den Geist. Seine Grundsätze fördern den Gerechtigkeitssinn, die Charakterstärke, die Bescheidenheit und die Entschlossenheit. Taekwon-Do gilt deshalb als Kunst der Selbstverteidigung.
 
-Bergel Taekwon-Do fait parti de l'association [Association Taekwon-Do ITF Canton de Berne/Verein Taekwon-Do ITF Kanton Bern](https://taekwondoitf-bern.github.io/) et de la [Fédération Suisse de Taekwon-Do ITF](https://www.taekwondo-itf.ch).
+Die Trainingsräume beim Turnhalle Mittelschule, [Fritz-Beck-Straße 1, 86899 Landsberg am Lech](https://maps.app.goo.gl/mJCrvKADfDtsRdyp6) am:
 
+- Donnerstag, 15:30–16:30 Uhr (Kinder 5–7 Jahren)
+- Donnerstag, 16:30–17:30 Uhr (Kinder 7-12 Jahren)
 
-![Alt Logo Bern](images/SmallLogo_Bergel.png){:width="75%"}
-![Alt Logo Bern](images/Logo_Bern.png){:width="50%"}
-![Alt Logo Swiss](images/logo_Switzerland.jpg){:width="100%"}
+Alexandre Bergel ist Vater von zwei Mädchen im Alter von 9 und 5 Jahren. Bergel Taekwon-Do ist Mitglied im [ITF Landesverband Bayern](https://www.itf-by.de).
 
-Bergel Taekwon-Do ITF est le résultat d'un effort collectif. En particulier, nous tenons à remercier
+Die Anmeldung ist das ganze Jahr über möglich. Schreiben Sie dazu eine E-Mail an [bergel.tkd@icloud.com](mailto:bergel.tkd@icloud.com). Busabunim Alexandre Bergel ist auch unter *+49 170 6988767* erreichbar (WhatsApp, iMessage).
 
-- Les parents pour leur confiance,
-- Sabunim François Couture pour son appui inconditionel,
-- Sarah Boog pour ses qualitées de designer graphique,
-- [Association Taekwon-Do ITF Canton de Berne/Verein Taekwon-Do ITF Kanton Bern](https://taekwondoitf-bern.github.io/),
-- [Fédération Suisse de Taekwon-Do ITF](https://www.taekwondo-itf.ch)
+![Logo von Bergel Taekwon-Do](images/SmallLogo_Bergel.png){:width="75%"}
+![Logo des Landesverbrand ITF](images/Logo_Bern.png){:width="50%"}
 
-_Mise à jour de ce site: 02-12-2024_
+Bergel Taekwon-Do ITF ist durch gemeinsame Arbeit entstanden. Unser besonderer Dank gilt
+
+- den Eltern für ihr Vertrauen,
+- Meister Guido Blätz für seine uneingeschränkte Unterstützung, von [Sportschule Chon-Ji](https://chon-ji.de)
+- Sarah Boog für ihre Arbeit als Grafikdesignerin,
+- dem [Landesverband Bayern](https://www.itf-by.de),
+
+_Stand vom 2. Dezember 2026_
