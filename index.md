@@ -21,7 +21,7 @@ Alexandre Bergel ist Vater von zwei Mädchen im Alter von 9 und 5 Jahren. Bergel
 Die Anmeldung ist das ganze Jahr über möglich. Schreiben Sie dazu eine E-Mail an [bergel.tkd@icloud.com](mailto:bergel.tkd@icloud.com). Busabunim Alexandre Bergel ist auch unter *+49 170 6988767* erreichbar (WhatsApp, iMessage).
 
 ![Logo von Bergel Taekwon-Do](images/SmallLogo_Bergel.png){:width="75%"}
-![Logo des Landesverbrand ITF](images/Logo_Bern.png){:width="50%"}
+![Logo des Landesverbrand ITF](images/itf-by-landesverband.png){:width="50%"}
 
 Bergel Taekwon-Do ITF ist durch gemeinsame Arbeit entstanden. Unser besonderer Dank gilt
 
