@@ -23,6 +23,9 @@ Alexandre Bergel spricht Französisch 🇫🇷, Spanisch 🇪🇸, Englisch 🇬
 
 Ausserhalb der Trainingshalle arbeitet Alexandre Bergel als [Informatikforscher](https://bergel.eu/). Er hat an der Universität Bern in Informatik promoviert.
 
+![Mit kinder](images/PHOTO-2025-06-25-21-34-18 2.jpg){:width="80%"}
+![Mit kinder](images/PHOTO-2025-06-25-21-34-18.jpg){:width="80%"}
+
 ![Kampf beim Weltcup 2014](images/WorldCup2014-Fight.JPEG){:width="80%"}
 ![Weltcup 2014](images/WorldCup2014.JPEG){:width="80%"}
 ![Vorführung](images/Presentation.jpg){:width="80%"}
